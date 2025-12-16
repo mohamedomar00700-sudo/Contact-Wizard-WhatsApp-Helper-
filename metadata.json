@@ -1,0 +1,5 @@
+{
+  "name": "Contact Wizard (WhatsApp Helper)",
+  "description": "A tool to convert Excel sheets into phone contacts (vCard) for easy WhatsApp group creation. Supports smart column detection.",
+  "requestFramePermissions": []
+}
